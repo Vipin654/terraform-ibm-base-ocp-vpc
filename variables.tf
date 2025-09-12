@@ -10,7 +10,7 @@ variable "group_id" {
 
 variable "region" {
   type        = string
-  description = "The IBM Cloud region where the cluster is provisioned."
+  description = "The IBM Cloud region in which the cluster is provisioned."
 }
 
 variable "use_private_endpoint" {
