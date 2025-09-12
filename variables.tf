@@ -5,7 +5,7 @@
 # Resource Group Variables
 variable "group_id" {
   type        = string
-  description = "The ID of an existing IBM Cloud resource group where the cluster is created."
+  description = "The ID of an existing IBM Cloud resource group where the VPC is created."
 }
 
 variable "region" {
